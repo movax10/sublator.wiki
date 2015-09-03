@@ -8,4 +8,5 @@ Gitter conversations:
 * QC: [https://gitter.im/movax10/QC](https://gitter.im/movax10/QC) 
 
 Repository: [https://github.com/movax10/sublator/](https://github.com/movax10/sublator/)
+
 Travis CI: [https://travis-ci.org/movax10/sublator](https://travis-ci.org/movax10/sublator)
