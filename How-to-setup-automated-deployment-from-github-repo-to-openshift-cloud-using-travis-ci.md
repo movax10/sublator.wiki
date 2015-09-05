@@ -33,25 +33,25 @@
 
   * After app created you can see following information:
 
-    ``` Application Options```
-    ``` -------------------```
-    ``` Domain:     mydomain```
-    ``` Cartridges: jbossews-2.0```
-    ``` Gear Size:  default```
-    ``` Scaling:    no```
+    ```    Application Options   
+        -------------------   
+        Domain:     mydomain   
+        Cartridges: jbossews-2.0   
+        Gear Size:  default   
+        Scaling:    no   
 
-    ``` Creating application 'myapp' ... done```
+        Creating application 'myapp' ... done   
 
 
-    ``` Waiting for your DNS name to be available ... done```
+        Waiting for your DNS name to be available ... done   
 
-    ``` Cloning into 'myapp'...```
-    ``` The authenticity of host 'myapp-mydoain.rhcloud.com (11.11.11.223)' can't be established.```
-    ``` RSA key fingerprint is cc:cc:77:cc:cc:cc:02:c7:72:7c:cc:cc:c0:90:88:c7.```
-    ``` Are you sure you want to continue connecting (yes/no)? yes```
-    ``` Warning: Permanently added 'myapp-mydomain.rhcloud.com,11.11.11.223' (RSA) to the list of known hosts.```
+        Cloning into 'myapp'...   
+        The authenticity of host 'myapp-mydoain.rhcloud.com (11.11.11.223)' can't be established.   
+        RSA key fingerprint is cc:cc:77:cc:cc:cc:02:c7:72:7c:cc:cc:c0:90:88:c7.   
+        Are you sure you want to continue connecting (yes/no)? yes   
+        Warning: Permanently added 'myapp-mydomain.rhcloud.com,11.11.11.223' (RSA) to the list of known hosts.   
 
-    ``` Your application 'myapp' is now available.```
+        Your application 'myapp' is now available.   
 
        URL:        http://myapp-mydomain.rhcloud.com/
         SSH to:     00eb0b0b0000e00a00000000@myapp-mydomain.rhcloud.com
@@ -59,6 +59,7 @@
           Cloned to:  /Users/myuser/Programming/myapp/
 
         Run 'rhc show-app myapp' for more details about your app.```
+
 
 2. Setup Travis CL tools:
     
