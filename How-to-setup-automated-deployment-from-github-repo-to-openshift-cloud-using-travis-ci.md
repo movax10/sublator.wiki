@@ -59,7 +59,8 @@
         Git remote: ssh://00eb0b0b0000e00a00000000@myapp-mydomain.rhcloud.com/~/git/myapp.git/
         Cloned to:  /Users/myuser/Programming/myapp/
 
-        Run 'rhc show-app myapp' for more details about your app.```
+        Run 'rhc show-app myapp' for more details about your app.
+```
 
 
 2. Setup Travis CL tools:
