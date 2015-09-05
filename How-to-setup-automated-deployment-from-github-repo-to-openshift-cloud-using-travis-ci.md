@@ -6,9 +6,7 @@
 
     ```
 $ rhc setup
-    ```
 
-    ```
 Login to openshift.redhat.com: user@example.com
 Password: password
 
