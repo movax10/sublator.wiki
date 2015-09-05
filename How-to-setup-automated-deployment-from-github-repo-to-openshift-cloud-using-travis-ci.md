@@ -6,7 +6,7 @@
 
     ```
 $ rhc setup
-```
+    ```
 
     ```
 Login to openshift.redhat.com: user@example.com
@@ -29,13 +29,13 @@ Your domain is unique to your account and is the suffix of the public URLs we as
 
 Please enter a domain (letters and numbers only) |<none>|: mydomain
 Your domain name 'MyDomain' has been successfully created   
-```
+    ```
 
   * After you setup openshift CL tools, ssh key and domain create your application(tomcat7 java application for me):
 
     ```
 $ rhc create-app myapp jbossews-2.0
-```
+    ```
 
   * After app created you can see following information:
 
@@ -67,7 +67,7 @@ Cloned to:  /Users/myuser/Programming/myapp/
 
 Run 'rhc show-app myapp' for more details about your app.
 
-```
+    ```
 
 
 2. Setup Travis CL tools:
