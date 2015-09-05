@@ -31,7 +31,7 @@
 
     ``` $ rhc create-app myapp jbossews-2.0```
 
-        After app created you can see following information:
+  * After app created you can see following information:
 
     ``` Application Options```
     ``` -------------------```
