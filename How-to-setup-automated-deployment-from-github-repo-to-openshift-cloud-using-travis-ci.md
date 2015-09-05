@@ -33,7 +33,7 @@
 
   * After app created you can see following information:
 
-      ``` Application Options   
+    ``` Application Options   
         -------------------   
         Domain:     mydomain   
         Cartridges: jbossews-2.0   
