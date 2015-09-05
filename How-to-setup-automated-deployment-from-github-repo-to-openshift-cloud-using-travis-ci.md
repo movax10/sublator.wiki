@@ -4,32 +4,38 @@
 
     Don't remember to generate ssh key!
 
-    ``` $ rhc setup```
+```
+$ rhc setup
+```
 
-    ``` Login to openshift.redhat.com: user@example.com```
-    ``` Password: password```
+```
+Login to openshift.redhat.com: user@example.com
+Password: password
 
-    ``` OpenShift can create and store a token on disk which allows to you to access the server without using your password. The key is stored in your home directory and should be kept secret. You can delete the key at any time by running 'rhc logout'.```
-    ``` Generate a token now? (yes|no) yes```
-    ``` Generating an authorization token for this client ... lasts about 1 day```
+OpenShift can create and store a token on disk which allows to you to access the server without using your password. The key is stored in your home directory and should be kept secret. You can delete the key at any time by running 'rhc logout'.
+Generate a token now? (yes|no) yes
+Generating an authorization token for this client ... lasts about 1 day
 
-    ``` Your public ssh key must be uploaded to the OpenShift server to access code.```
-    ``` Upload now? (yes|no) yes```
+Your public ssh key must be uploaded to the OpenShift server to access code.
+Upload now? (yes|no) yes
 
-    ``` Since you do not have any keys associated with your OpenShift account, your new key will be uploaded as the 'default' key```
+Since you do not have any keys associated with your OpenShift account, your new key will be uploaded as the 'default' key
 
-    ``` Uploading key 'default' from ~\.ssh\id_rsa.pub ... done```
+Uploading key 'default' from ~\.ssh\id_rsa.pub ... done
 
-    ``` Checking for a domain ... none```
+Checking for a domain ... none
 
-    ``` Your domain is unique to your account and is the suffix of the public URLs we assign to your applications. You may configure your domain here or leave it blank and use 'rhc domain create' to create a domain later. You will not be able to create applications without first creating a domain.```
+Your domain is unique to your account and is the suffix of the public URLs we assign to your applications. You may configure your domain here or leave it blank and use 'rhc domain create' to create a domain later. You will not be able to create applications without first creating a domain.
 
-    ``` Please enter a domain (letters and numbers only) |<none>|: mydomain```
-    ``` Your domain name 'MyDomain' has been successfully created```
+Please enter a domain (letters and numbers only) |<none>|: mydomain
+Your domain name 'MyDomain' has been successfully created   
+```
 
   * After you setup openshift CL tools, ssh key and domain create your application(tomcat7 java application for me):
 
-    ``` $ rhc create-app myapp jbossews-2.0```
+```
+$ rhc create-app myapp jbossews-2.0
+```
 
   * After app created you can see following information:
 
