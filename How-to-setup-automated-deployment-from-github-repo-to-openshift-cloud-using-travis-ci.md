@@ -13,14 +13,14 @@
        Generate a token now? (yes|no) yes
        Generating an authorization token for this client ... lasts about 1 day```
 
-    ```Your public ssh key must be uploaded to the OpenShift server to access code.
+    ``` Your public ssh key must be uploaded to the OpenShift server to access code.
        Upload now? (yes|no) yes
 
        Since you do not have any keys associated with your OpenShift account, your new key will be uploaded as the 'default' key
 
        Uploading key 'default' from ~\.ssh\id_rsa.pub ... done```
 
-    ```Checking for a domain ... none
+    ``` Checking for a domain ... none
 
        Your domain is unique to your account and is the suffix of the public URLs we assign to your applications. You may configure your domain here or leave it blank and use 'rhc domain create' to create a domain later. You will not be able to create applications without first creating a domain.
 
