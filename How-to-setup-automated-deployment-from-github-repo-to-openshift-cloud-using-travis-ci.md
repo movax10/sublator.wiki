@@ -28,7 +28,7 @@ Checking for a domain ... none
 Your domain is unique to your account and is the suffix of the public URLs we assign to your applications. You may configure your domain here or leave it blank and use 'rhc domain create' to create a domain later. You will not be able to create applications without first creating a domain.
 
 Please enter a domain (letters and numbers only) |<none>|: mydomain
-Your domain name 'MyDomain' has been successfully created   
+Your domain name 'mydomain' has been successfully created   
     ```
 
   * After you setup openshift CL tools, ssh key and domain create your application(tomcat7 java application for me):
@@ -66,9 +66,7 @@ Git remote: ssh://00eb0b0b0000e00a00000000@myapp-mydomain.rhcloud.com/~/git/myap
 Cloned to:  /Users/myuser/Programming/myapp/
 
 Run 'rhc show-app myapp' for more details about your app.
-
     ```
-
 
 2. Setup Travis CL tools:
     
