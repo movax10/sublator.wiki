@@ -12,6 +12,7 @@
     ``` OpenShift can create and store a token on disk which allows to you to access the server without using your password. The key is stored in your home directory and should be kept secret. You can delete the key at any time by running 'rhc logout'.
        Generate a token now? (yes|no) yes
        Generating an authorization token for this client ... lasts about 1 day```
+
     ```Your public ssh key must be uploaded to the OpenShift server to access code.
        Upload now? (yes|no) yes
 
@@ -25,9 +26,13 @@
 
        Please enter a domain (letters and numbers only) |<none>|: mydomain
        Your domain name 'MyDomain' has been successfully created```
+
   * After you setup openshift CL tools, ssh key and domain create your application(tomcat7 java application for me):
+
     ``` $ rhc create-app myapp jbossews-2.0```
-    After app created you can see following information:
+
+        After app created you can see following information:
+
     ``` Application Options
     -------------------
     Domain:     mydomain
