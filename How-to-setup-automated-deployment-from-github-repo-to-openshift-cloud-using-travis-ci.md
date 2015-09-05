@@ -182,4 +182,12 @@ before_install:
 - in id_rsa.enc -out ~/.ssh/id_rsa -d
     ```
 
+9. Add .travis.yml and ssh encrypted key to git:
+
+  ```
+$ git add .travis.yml id_rsa.enc
+$ git commit -m "travis openshift deployment"
+$ git push origin master
+  ```
+
 9. Add github yourproject to travis and enjoy automated deployment after each commit.
