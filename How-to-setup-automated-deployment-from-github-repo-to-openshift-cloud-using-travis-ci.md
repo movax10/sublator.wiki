@@ -65,11 +65,13 @@ Cloned to:  /Users/myuser/Programming/myapp/
 
 Run 'rhc show-app myapp' for more details about your app.
     ```
+
     Remember your known hosts:
 
     ```
 myapp-mydomain.rhcloud.com,11.11.11.223
     ```
+
     and your ssh path:
 
     ```
