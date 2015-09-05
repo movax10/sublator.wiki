@@ -1,8 +1,8 @@
 1. Setup Openshift account
   * Create openshift account: [https://www.openshift.com/app/account/new](https://www.openshift.com/app/account/new)
-  * Setup openshift command line tools: [https://developers.openshift.com/en/managing-client-tools.html](https://developers.openshift.com/en/managing-client-tools.html). 
+  * Setup openshift command line tools(Install Ruby if you don't): [https://developers.openshift.com/en/managing-client-tools.html](https://developers.openshift.com/en/managing-client-tools.html). 
 
-    Don't remember to generate ssh key!
+    Don't forget to generate ssh key!
 
     ```
 $ rhc setup
@@ -35,7 +35,7 @@ Your domain name 'mydomain' has been successfully created
 $ rhc create-app myapp jbossews-2.0
     ```
 
-  * After app created you can see following information:
+  * After app created you can see the following information:
 
     ```
 Application Options   
@@ -51,7 +51,7 @@ Creating application 'myapp' ... done
 Waiting for your DNS name to be available ... done   
 
 Cloning into 'myapp'...   
-The authenticity of host 'myapp-mydoain.rhcloud.com (11.11.11.223)' can't be established.   
+The authenticity of host 'myapp-mydomain.rhcloud.com (11.11.11.223)' can't be established.   
 RSA key fingerprint is cc:cc:77:cc:cc:cc:02:c7:72:7c:cc:cc:c0:90:88:c7.   
 Are you sure you want to continue connecting (yes/no)? yes   
 Warning: Permanently added 'myapp-mydomain.rhcloud.com,11.11.11.223' (RSA) to the list of known hosts.   
@@ -67,4 +67,10 @@ Run 'rhc show-app myapp' for more details about your app.
     ```
 
 2. Setup Travis CL tools:
-    
+  ```
+$ gem install travis
+  ```
+3. Go to you repository path(or clone it from github if you didn't)
+  ```
+$ cd ~/path/to/your/repository
+  ```
