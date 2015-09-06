@@ -1,3 +1,5 @@
+Moqups for sprints: [https://moqups.com/movax10@gmail.com/yY3L814g](https://moqups.com/movax10@gmail.com/yY3L814g)
+
 1. Sprint 1:
 
   Add ability to upload subtitles from your own computer, press SUBLATE button and show words and it’s count.(subtitles: ENG, translation: RUS, dropdowns inactive for choosing language)
@@ -21,7 +23,7 @@
 
 6. Sprint 6:
 
-  Add ability to add user’s own words translations and show list of unknown words.(subtitles: ENG, translation: RUS, dropdowns inactive for choosing language).
+  Add ability to add user’s own words translations.(subtitles: ENG, translation: RUS, dropdowns inactive for choosing language).
 
 7. Sprint 7:
 
