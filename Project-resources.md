@@ -12,3 +12,5 @@ Repository: [https://github.com/movax10/sublator/](https://github.com/movax10/su
 Travis CI: [https://travis-ci.org/movax10/sublator](https://travis-ci.org/movax10/sublator)
 
 Online application: [http://sublator-movax10.rhcloud.com/](http://sublator-movax10.rhcloud.com/)
+
+Moqups for sprints: [https://moqups.com/movax10@gmail.com/yY3L814g](https://moqups.com/movax10@gmail.com/yY3L814g)
