@@ -17,7 +17,7 @@
 
 5. Sprint 5:
 
-  Add ability to register by social networks(VK, google+, twitter, facebook, etc.).(subtitles: ENG, translation: RUS, dropdowns inactive for choosing language).
+  Add ability to register by social networks(google+).(subtitles: ENG, translation: RUS, dropdowns inactive for choosing language).
 
 6. Sprint 6:
 
