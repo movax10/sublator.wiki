@@ -14,7 +14,7 @@ then go to http://localhost:8080/sublator
 Running with installed tomcat:
 
 ```
-$ mvn clean package -Popenshift
+$ mvn clean package
 $ cp target/ROOT.war /path/to/tomcat
 then go to http://localhost:8080/
 ```
