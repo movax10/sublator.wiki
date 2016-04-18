@@ -2,7 +2,7 @@
 http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/
 
 **IDE(free to choose)**
-http://www.ex.ua/84164135 http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr
+https://www.jetbrains.com/idea/download/ http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr
 
 **MAVEN 3**
 http://www.mkyong.com/maven/how-to-install-maven-in-ubuntu/ 
